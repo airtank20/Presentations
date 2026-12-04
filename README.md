@@ -4,6 +4,7 @@ Presentations
 # Presentations - 2026
 Date | Event | Session | Recording | Files
 --- | --- | --- | --- | ---
+12/5/26 | Day of Data - Houston | Exploring Optimized Locking in SQL Server 2025 | | [Download](https://github.com/airtank20/Presentations/tree/master/2026/Day-of-Data-Houston)
 11/18/26 | Data Under Pressure User Group | Faster Storage, Stubborn Redo: An Availability Group Story | | [Download](https://github.com/airtank20/Presentations/tree/master/2026/Data-Under-Pressure-UG)
 11/11/26 | Richmond SQL Server User Group | Exploring Optimized Locking in SQL Server 2025 | | [Download](https://github.com/airtank20/Presentations/tree/master/2026/Richmond-SQL-Server-UG)
 10/24/26 | Day of Data - St Louis | Better or Worse For Your Workloads: Azure SQL vs. SQL in Fabric | | [Download](https://github.com/airtank20/Presentations/tree/master/2026/Day-of-Data-St-Louis)
